@@ -1,4 +1,4 @@
-The project modifies a garage door opener that uses a single momentary push button mounted on the wall to move the garage door. The button moves and stops the door and also changes the direction.
+The project modifies a garage door opener that uses a single momentary push button mounted on the wall. The button moves and stops the door and also changes the direction.
 
 # Hardware components:
 * Raspberry Pi
