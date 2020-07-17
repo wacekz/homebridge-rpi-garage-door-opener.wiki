@@ -26,7 +26,7 @@ With the garage door closed I attached the closed sensor to the rail so it does 
 
 I used pin 29 and 30 (ground) for the sensor.
 
-# Connectin open sensor
+# Connecting open sensor
 With the garage door fully open I attached the open sensor to the rail parallel to the magnet. I used pin 31 and 34 (ground).
 
 # It is not hardware but...
